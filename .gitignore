@@ -1,0 +1,40 @@
+# Build outputs
+build/
+
+# Screenshots / rendered images
+*.ppm
+luminancetonemapping/
+perchanneltonemapping/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.code-workspace
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MSTest test Results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NuGet Packages
+*.nupkg
+**/packages/*
+*.nuget.props
+*.nuget.targets
+
+# Local History for Visual Studio
+.localhistory/
+
+# Backup & report files from converting an old project file
+# to a newer Visual Studio version. Backup files are not needed,
+# because we have git ;-)
+_UpgradeReport_Files/
+Backup*/
+Upgrade*.XML
+Upgrade*.xls
